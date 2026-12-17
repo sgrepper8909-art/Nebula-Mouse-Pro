@@ -1,0 +1,20 @@
+{
+  "name": "Nebula Mouse Pro",
+  "short_name": "Nebula Pro",
+  "description": "Game launcher dan keymapper simulasi oleh Henpeex.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "scope": "./",
+  "categories": ["games", "utilities", "productivity"],
+  "background_color": "#080b0c",
+  "theme_color": "#080b0c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
